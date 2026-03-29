@@ -1,0 +1,33 @@
+.app-container {
+  max-width: 500px;
+  margin: 40px auto;
+  /* background: #f8f9fa; */
+  background-color: seagreen;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", sans-serif;
+}
+.app-container > * {
+  margin-bottom: 20px;
+}
+.header{
+    text-align: center;
+    margin: 2rem 0;
+}
+.header-title {
+  font-size: 2rem;
+  color:  #333;;
+}
+.header-title {
+  font-size: 2rem;
+  color: #000
+}
+.header-balance {
+  font-size: 1.2rem;
+  color: #000;
+}
+.header-balance span {
+  font-weight: bold;
+  color: #000;
+}

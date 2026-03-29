@@ -1,0 +1,46 @@
+  .balance-container {
+    margin-top: 20px;
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+
+.balance-container h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.balance-container h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.positive {
+  color: #2ecc71;
+}
+
+.negative {
+  color: #e74c3c;
+}
+
+.income-expense {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 10px;
+}
+
+.income-box,
+.expense-box {
+  flex: 1;
+  padding: 10px;
+}
+
+.income {
+  color: #2ecc71;
+}
+
+.expense {
+  color: #e74c3c;
+}
